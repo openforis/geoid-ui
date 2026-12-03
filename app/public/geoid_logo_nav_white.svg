@@ -1,29 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="40" viewBox="0 0 128 40" fill="none">
-  <g transform="scale(0.0766283524904215)">
-    <mask id="mask_nav_a" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="522" height="522">
-      <circle cx="261" cy="261" r="261" fill="#D9D9D9"></circle>
-  </mask>
-  <g mask="url(#mask_nav_a)">
-    <mask id="mask_nav_b" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="522" height="522">
-      <circle cx="261" cy="261" r="261" fill="#D9D9D9"></circle>
+  <g transform="scale(0.21621621621621623)">
+    <mask id="mask_nav_a" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="185" height="185">
+      <path d="M92.5 0C143.586 2.13735e-06 185 41.4137 185 92.5C185 143.586 143.586 185 92.5 185C41.4137 185 2.23305e-06 143.586 0 92.5C-2.23305e-06 41.4137 41.4137 2.23305e-06 92.5 0Z" fill="#DB2626"></path>
     </mask>
-    <g mask="url(#mask_nav_b)">
-      <path d="M126.426 130.5H261.004V261H126.426V130.5Z" fill="#4B7ABD" stroke="white" stroke-width="8"></path>
-      <rect x="395.58" y="259" width="130.5" height="130.5" fill="#599609" stroke="white" stroke-width="8"></rect>
-      <path d="M261.504 -9.01758H527.515V261.5H394L261.504 135V-9.01758Z" fill="#599609" stroke="white" stroke-width="8"></path>
-      <path d="M126.426 261H395.582V395.578V530.156H261.004V395.578H126.426V261Z" fill="#72AE23" stroke="white" stroke-width="8"></path>
-      <path d="M261.008 130.5L395.586 261H261.008V130.5Z" fill="#5EA4E4" stroke="white" stroke-width="8" stroke-linejoin="bevel"></path>
-      <path d="M306.59 532.023L-4.50842 523.288V392.255L306.59 392.255V532.023Z" fill="#4C7E0B" stroke="white" stroke-width="8"></path>
-      <path d="M126.426 391.499L-8.15233 391.499V260.999H126.426V391.499Z" fill="#72AE23" stroke="white" stroke-width="6"></path>
-      <path d="M395.58 530.155L526.08 391.499H395.58V530.155Z" fill="#599609" stroke="white" stroke-width="6"></path>
-      <path d="M-6.11523 261L-6.11525 -8.15622L126.424 -8.15622L261.002 -8.15623L261.002 134.578L128.463 134.578L126.424 261L-6.11523 261Z" fill="#72AE23" stroke="white" stroke-width="8"></path>
-      <path d="M261 -1.14087e-05C405.146 -1.77095e-05 522 116.854 522 261C522 405.146 405.146 522 261 522C116.854 522 -5.10784e-06 405.146 -1.14087e-05 261C-1.77095e-05 116.854 116.854 -5.10784e-06 261 -1.14087e-05ZM261 476.73C380.144 476.73 476.73 380.144 476.73 261C476.73 141.855 380.144 45.2698 261 45.2698C141.855 45.2698 45.2698 141.856 45.2698 261C45.2698 380.144 141.856 476.73 261 476.73Z" fill="#1B5471"></path>
+    <g mask="url(#mask_nav_a)">
+      <circle cx="92.5" cy="92.5" r="92.5" transform="rotate(-90 92.5 92.5)" fill="#81AF44"></circle>
+      <path d="M92.5 -4.0433e-06C143.586 -6.27636e-06 185 41.4137 185 92.5C185 143.586 143.586 185 92.5 185C41.4137 185 -1.81025e-06 143.586 -4.0433e-06 92.5C-6.27636e-06 41.4137 41.4137 -1.81025e-06 92.5 -4.0433e-06ZM92.5 158.135C128.749 158.135 158.135 128.749 158.135 92.5C158.135 56.251 128.749 26.8654 92.5 26.8654C56.251 26.8654 26.8654 56.251 26.8654 92.5C26.8654 128.749 56.251 158.135 92.5 158.135Z" fill="#1B5471"></path>
       <g style="mix-blend-mode:overlay">
-        <circle cx="511" cy="466" r="323" fill="white" fill-opacity="0.4"></circle>
+        <circle cx="153.99" cy="141.94" r="97.2845" fill="white" fill-opacity="0.4"></circle>
       </g>
     </g>
-  </g>
   </g>
   <text x="44.5" y="27.4" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#e8eaeb">GeoID</text>
 </svg>
