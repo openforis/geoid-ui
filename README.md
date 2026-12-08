@@ -22,7 +22,7 @@ Set in `app/.env.local`:
 | Variable | Description |
 |---|---|
 | `GEOID_BASE_URL` | GeoID API base URL |
-| `MAX_REQUEST_BODY_SIZE_KB` | Upload size limit (default 1024) |
+| `MAX_REQUEST_BODY_SIZE_KB` | Upload size limit (default and maximum 10240) |
 | `MAX_MAP_FEATURES` | Most features the map opens (default 100) |
 | `CARTO_BASEMAP_KEY` | CARTO basemap key (optional) |
 | `AUTH_SECRET`, `KEYCLOAK_*` | Keycloak sign-in, off until `KEYCLOAK_ISSUER` is set |

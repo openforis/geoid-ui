@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import dynamic from 'next/dynamic'
 import {
   ArrowLeft,
@@ -50,7 +50,7 @@ export function ResultsView({
   downloadLabel,
   copyText,
 }: ResultsViewProps) {
-  const text = JSON.stringify(geojson, null, 2)
+  const text = useMemo(() => JSON.stringify(geojson, null, 2), [geojson])
   const { features } = geojson
   const showMap = features.length <= mapConfig.maxFeatures
   const [view, setView] = useState<'map' | 'geojson'>(showMap ? 'map' : 'geojson')

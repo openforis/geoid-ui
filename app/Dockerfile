@@ -13,9 +13,9 @@ RUN npm run build
 
 FROM node:24-slim AS runner
 WORKDIR /app
-COPY app/package.json app/package-lock.json ./
-RUN npm ci --omit=dev
-COPY --from=builder /app/.next ./.next
+ENV HOSTNAME=0.0.0.0
+COPY --from=builder /app/.next/standalone ./
+COPY --from=builder /app/.next/static ./.next/static
 COPY --from=builder /app/public ./public
 EXPOSE 3000
-CMD ["npm", "start"]
+CMD ["node", "server.js"]

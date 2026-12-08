@@ -9,7 +9,7 @@ function envInt(name: string, fallback: number): number {
 
 export function getSubmissionConfig() {
   return {
-    maxRequestBodySizeKb: envInt('MAX_REQUEST_BODY_SIZE_KB', 1024),
+    maxRequestBodySizeKb: envInt('MAX_REQUEST_BODY_SIZE_KB', 10240),
   }
 }
 
